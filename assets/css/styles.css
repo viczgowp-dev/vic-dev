@@ -960,4 +960,6 @@ footer>span,footer>a:last-child {
   font-size: 18px;
   line-height: 1;
   vertical-align: middle;
+  margin-left: unset;
+  margin-right: 12px;
 }
