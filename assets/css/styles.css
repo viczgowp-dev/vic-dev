@@ -953,3 +953,11 @@ footer>span,footer>a:last-child {
     padding:24px;
   }
 }
+
+.contact-links .phone-flag {
+  display: inline-block;
+  margin: 0 8px 0 0;
+  font-size: 18px;
+  line-height: 1;
+  vertical-align: middle;
+}
